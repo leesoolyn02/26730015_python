@@ -105,11 +105,11 @@ for key, value in count.items():
     print(key, ":", value)
 
 # 딕셔너리에서 key만 출력 (keys())
-print(count.keys())
-print(*count.keys())
+print(count.keys()) #dict_keys(['apple', 'banana', 'melon'])
+print(*count.keys()) #apple banana melon
 # 딕셔너리에서 value만 출력 (values())
-print(count.values())
-print(*count.values())
+print(count.values()) #dict_values([3, 2, 1])
+print(*count.values()) #3 2 1
 
 
 
