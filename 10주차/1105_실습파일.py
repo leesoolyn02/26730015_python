@@ -7,7 +7,7 @@ b,c,d = 1,2,3
 print(type(b),type(c),type(d))
 >>> int
 
-# tuple(튜플은 변경은 불가하지만 변경은 가능)
+# tuple(튜플은 변경은 불가)
 a = 1,2,3
 print(type(a))
 
