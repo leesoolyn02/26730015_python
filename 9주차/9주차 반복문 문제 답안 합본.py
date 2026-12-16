@@ -31,7 +31,7 @@ p20740():
     print(total)
 
 
-def p20742():
+p20742():
     """1부터 입력받은 수까지 짝수 출력"""
     n = int(input())
     for i in range(2, n + 1, 2):
@@ -126,7 +126,7 @@ p20744():
             print("ERROR")
 
 
-def p20751():
+ p20751():
     """1 NEW, 2 OPEN, 3 SAVE, 4 QUIT, 기타 AGAIN"""
     while True:
         n = int(input())
@@ -195,7 +195,9 @@ def p20751():
             break
         if n % 2 == 0:
             count += 1
-    print(count)
+    print(count) 
+# count += 1 개수 세기 
+# count += i 숫자 더하기 
 
 
  p20758():
