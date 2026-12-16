@@ -97,12 +97,18 @@ count = {}  # set을 만들려면 b = set()
 
 for fruit in fruits:
     count[fruit] = count.get(fruit, 0) + 1
-    
+
+>>>
+{'apple': 3, 'banana': 2, 'melon': 1}
 
 
 # 항목 key, value출력 (items())
 for key, value in count.items():
     print(key, ":", value)
+>>>
+apple : 3
+banana : 2
+melon : 1
 
 # 딕셔너리에서 key만 출력 (keys())
 print(count.keys()) #dict_keys(['apple', 'banana', 'melon'])
