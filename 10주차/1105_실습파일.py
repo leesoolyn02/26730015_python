@@ -71,11 +71,13 @@ for x in sorted(fruits):
 # add() 요소 추가
 fruits = {"apple", "banana", "grape"}
 fruits.add("kiwi")
-print(fruits)
-fruits.discard("o") #remove()
-print(fruits)
+print(fruits) #{'apple', 'banana', 'grape', 'kiwi'}
+
+fruits.discard("o") #remove()는 없는 요소를 삭제하면 오류 발생, discard() 없는 요소를 삭제해도 오류 없음
+print(fruits) #{'apple', 'banana', 'grape', 'kiwi'} 집합에 "o"가 없으므로 아무것도 삭제되지 않음
+
 fruits.clear()
-print(fruits)
+print(fruits) #set()
 
 
 num ={"one":1,"two":2,"three":3}
